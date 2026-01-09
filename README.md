@@ -6,8 +6,8 @@ The focus is on learning the core concepts behind agents rather than building a 
 
 ## What’s in here
 
-- A simple instruction based agent ()
-- A tool using agent that calls constrained Java functions  
+- A simple instruction based agent (TravelPlanningAgent.java)
+- A tool using agent that calls constrained Java functions (MorningAssistantAgent.java)
 
 These examples are intentionally minimal and use mocked data where appropriate.
 
